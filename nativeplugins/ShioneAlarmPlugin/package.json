@@ -1,0 +1,20 @@
+{
+  "name": "ShioneAlarmPlugin",
+  "id": "ShioneAlarmPlugin",
+  "version": "1.0.0",
+  "description": "后台闹钟插件",
+  "_dp_type": "nativeplugin",
+  "_dp_nativeplugin": {
+    "android": {
+      "plugins": [
+        {
+          "type": "module",
+          "name": "ShioneAlarmPlugin",
+          "class": "com.shione.alarm.AlarmPlugin"
+        }
+      ],
+      "integrateType": "aar",
+      "minSdkVersion": 21
+    }
+  }
+}

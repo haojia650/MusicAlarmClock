@@ -1,0 +1,11 @@
+android {
+    compileSdkVersion 34
+    defaultConfig {
+        minSdkVersion 21
+        targetSdkVersion 34
+    }
+    dependencies {
+        implementation 'androidx.core:core:1.9.0'
+        implementation 'androidx.appcompat:appcompat:1.6.1'
+    }
+}
